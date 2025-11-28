@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Training Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        function checkQuiz() {
+            let score = 0;
+
+            // Question 1
+            let q1 = document.querySelector('input[name="q1"]:checked');
+            if(q1 && q1.value === 'b') score++;
+
+            // Question 2
+            let q2 = document.querySelector('input[name="q2"]:checked');
+            if(q2 && q2.value === 'a') score++;
+
+            // Question 3
+            let q3 = document.querySelector('input[name="q3"]:checked');
+            if(q3 && q3.value === 'c') score++;
+
+            document.getElementById('result').innerText = `Your Score: ${score} / 3`;
+        }
+    </script>
+</head>
+<body>
+<header class="main-header">
+    <div class="logo">🌸 Learn Programming</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="examples.html">Examples</a>
+        <a href="quiz.html" class="active">Quiz</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Quiz</h1>
+    <p>Test your knowledge on the programming concepts you learned.</p>
+</section>
+
+<section class="quiz-container">
+    <div class="quiz-question">
+        <h3>1. Which operator is used for addition?</h3>
+        <label class="quiz-option"><input type="radio" name="q1" value="a"> - </label>
+        <label class="quiz-option"><input type="radio" name="q1" value="b"> + </label>
+        <label class="quiz-option"><input type="radio" name="q1" value="c"> * </label>
+    </div>
+
+    <div class="quiz-question">
+        <h3>2. Which keyword starts a conditional statement?</h3>
+        <label class="quiz-option"><input type="radio" name="q2" value="a"> if </label>
+        <label class="quiz-option"><input type="radio" name="q2" value="b"> loop </label>
+        <label class="quiz-option"><input type="radio" name="q2" value="c"> print </label>
+    </div>
+
+    <div class="quiz-question">
+        <h3>3. Which loop repeats a block of code while a condition is true?</h3>
+        <label class="quiz-option"><input type="radio" name="q3" value="a"> for </label>
+        <label class="quiz-option"><input type="radio" name="q3" value="b"> if </label>
+        <label class="quiz-option"><input type="radio" name="q3" value="c"> while </label>
+    </div>
+
+    <button class="quiz-submit-btn" onclick="checkQuiz()">Submit Quiz</button>
+    <div id="result" class="quiz-score"></div>
+</section>
+
+<footer>
+    <p>© 2025 Training Website – TT284 Project</p>
+</footer>
+
+</body>
+</html>

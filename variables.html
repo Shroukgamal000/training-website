@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lesson: Variables</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+  <div class="logo">
+    <span class="logo-icon">⌘</span> Shrouk Academy
+</div>
+
+</head>
+<body>
+  <header class="nav-box">
+    <nav class="nav-inner">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="lessons.html">Lessons</a>
+      <a class="nav-link" href="examples.html">Examples</a>
+      <a class="nav-link" href="quiz.html">Quiz</a>
+    </nav>
+  </header>
+
+  <main class="container lesson-page">
+    <div class="lesson-header">
+      <h1>Variables — المتغيرات</h1>
+      <div class="lesson-nav">
+        <a class="btn" href="index.html">Back to Home</a>
+        <button class="btn ghost" onclick="goBack()">Previous Page</button>
+      </div>
+    </div>
+
+    <article class="card">
+      <h2>ما هي المتغيرات؟</h2>
+      <p>المتغير هو اسم يخزن قيمة في الذاكرة. يمكن تغييرها لاحقًا.</p>
+      <p>في JavaScript: <code>let</code>, <code>const</code>, <code>var</code>.</p>
+    </article>
+
+    <article class="card">
+      <h2>أمثلة ونصائح</h2>
+      <pre>
+// تعريف متغير قابل للتغيير
+let score = 0;
+score = score + 5;
+
+// تعريف ثابت لا يتغير
+const PI = 3.14;
+      </pre>
+      <p>نصيحة: استخدمي <code>const</code> للقيم الثابتة و<code>let</code> للقيم التي تتغير.</p>
+    </article>
+
+    <article class="card">
+      <h2>تمرين + حل</h2>
+      <p>تمرين: احسبي مجموع 3 أعداد تدخلها المستخدم.</p>
+      <pre>
+const a = Number(prompt('a:'));
+const b = Number(prompt('b:'));
+const c = Number(prompt('c:'));
+if(!Number.isNaN(a)&&!Number.isNaN(b)&&!Number.isNaN(c)){
+  alert('Sum = ' + (a+b+c));
+} else alert('Enter valid numbers');
+      </pre>
+    </article>
+
+    <div class="bottom-links">
+      <a class="btn" href="lesson-operators.html">Next: Operators</a>
+      <a class="btn ghost" href="lessons.html">Back to Lessons</a>
+    </div>
+  </main>
+</body>
+</html>
